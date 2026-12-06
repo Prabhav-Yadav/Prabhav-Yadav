@@ -32,7 +32,6 @@
   <a href="#toolchain--live-github-stats"><b>Tech Stack</b></a>
 </p>
 
-<a href="mailto:prabhavkyadav@gmail.com"><img src="https://img.shields.io/badge/Email-prabhavkyadav%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/py-devops/"><img src="https://img.shields.io/badge/LinkedIn-py--devops-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Prabhav-Yadav&color=00D2FF&style=for-the-badge&label=PROFILE+VIEWS" />
 
